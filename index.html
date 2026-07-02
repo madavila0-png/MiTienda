@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juguetes de Ayer y Hoy</title>
+    
+    <style>
+        body { background-color: #eaddcf; color: #4a3625; font-family: 'Helvetica Neue', Arial, sans-serif; margin: 0; padding: 0; }
+        header { background-color: #f7c353; padding: 20px 40px; border-bottom: 4px solid #4a3625; display: flex; justify-content: space-between; align-items: center; }
+        h1 { margin: 0; font-size: 28px; text-transform: uppercase; letter-spacing: 2px; color: #4a3625; }
+        nav { padding: 15px 40px; background-color: #fff9f0; border-bottom: 4px solid #4a3625; }
+        ul { list-style-type: none; padding: 0; margin: 0; display: flex; gap: 15px; }
+        li { background-color: #4a3625; color: #f7c353; padding: 10px 20px; border-radius: 20px; font-size: 14px; font-weight: bold; cursor: pointer; }
+        main { padding: 40px; max-width: 1200px; margin: 0 auto; }
+        .contenedor-productos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        .producto {
+            border: 4px solid #4a3625;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            position: relative;
+            box-shadow: 8px 8px 0px #cf9d38; 
+            display: flex;
+            flex-direction: column; 
+        }
+
+        .producto::before {
+            content: ""; position: absolute; top: -4px; left: -4px; width: 30px; height: 30px;
+            background-color: #f7c353; border-right: 4px solid #4a3625; border-bottom: 4px solid #4a3625; border-radius: 10px 0 10px 0;
+        }
+
+        /* ESTE ES EL ESTILO QUE HACE QUE LAS FOTOS REALES SE VEAN BIEN */
+        .imagen-producto {
+            width: 100%;
+            height: 220px;
+            object-fit: cover; 
+            border: 3px solid #4a3625;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-sizing: border-box; 
+        }
+
+        button { background-color: #f7c353; color: #4a3625; border: 3px solid #4a3625; padding: 12px; width: 100%; font-weight: bold; font-size: 15px; cursor: pointer; border-radius: 8px; box-shadow: 4px 4px 0px #4a3625; margin-top: auto; }
+        button:active { transform: translate(4px, 4px); box-shadow: 0px 0px 0px #4a3625; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Juguetes de Ayer y Hoy</h1>
+        <div style="font-weight: bold;">🔍 Buscar sistema... &nbsp;&nbsp;|&nbsp;&nbsp; 👤 Perfil</div>
+    </header>
+
+    <nav>
+        <div style="font-weight: bold; margin-bottom: 12px; color: #4a3625;">Filtros de Inventario:</div>
+        <ul>
+            <li>Ropa</li>
+            <li>Juguetes</li>
+            <li>Varios</li>
+        </ul>
+    </nav>
+
+    <main>
+        <h3 style="margin-top: 0; color: #4a3625; font-size: 24px; margin-bottom: 25px;">Equipamiento Destacado</h3>
+        
+        <div class="contenedor-productos">
+            
+            <div class="producto">
+               <img src="./imagenes/IMG_8788.jpg" alt="Funko Wolverine" class="imagen-producto">
+                
+                <h4>Funko pop Wolverine</h4>
+                <p style="font-size: 14px; color: #666;">Figura coleccionable.</p>
+                <p><strong>$150.00 MXN</strong></p>
+                <button onclick="alert('¡Funko pop Wolverine añadido a tu inventario!')">Añadir al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="./imagenes/IMG_8789.jpg" alt="Funko Donald" class="imagen-producto">
+                
+                <h4>Funko pop Donald Duck</h4>
+                <p style="font-size: 14px; color: #666;">Figura coleccionable.</p>
+                <p><strong>$150.00 MXN</strong></p>
+                <button onclick="alert('¡Funko pop Donald Duck añadido a tu inventario!')">Añadir al carrito</button>
+            </div>            
+
+        </div>
+    </main>
+
+</body>
+</html>
